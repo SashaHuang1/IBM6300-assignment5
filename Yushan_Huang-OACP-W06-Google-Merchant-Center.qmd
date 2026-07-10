@@ -1,0 +1,119 @@
+---
+title: "OACP-W06 Google Merchant Center: Shopify Connection Lab"
+author: "Yushan Huang"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+    code-fold: true
+    code-overflow: wrap
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Introduction
+
+This report documents my attempt to connect my Shopify practice store, **CPP Bronco Fresh Market**, to **Google Merchant Center** through Shopify's **Google & YouTube** sales channel. The store was created as a practice e-commerce prototype inspired by CPP Farm Store. It includes product pages, product images, prices, collections, navigation, an About page, contact information, and basic policy pages.
+
+The goal of this lab was not to fully launch Google Shopping Ads or receive final product approval. Instead, the purpose was to experience the Shopify-to-Google Merchant Center setup process, document the connection attempt, identify barriers, and explain what a real retailer would need to prepare before using Google Merchant Center successfully.
+
+::: callout-note
+## Store Used for This Lab
+
+**Store name:** CPP Bronco Fresh Market\
+**Platform:** Shopify\
+**Connection method:** Google & YouTube sales channel\
+**Merchant Center result:** Store connected, products synced, but product visibility was limited because of missing shipping information and pending review.
+:::
+
+# Connection Attempt Evidence
+
+I first checked the Shopify sales channels area. At the beginning of the process, the store had several sales channels installed, but Google & YouTube needed to be added and configured for Merchant Center connection.
+
+![Shopify sales channels before completing Google setup.](gmc-01-sales-channels.png){#fig-sales width="100%"}
+
+After installing and opening the Google & YouTube channel, the setup process asked me to connect my Google account, connect a Google Merchant Center account, and check the online store requirements. The setup screen showed that the Google account and Merchant Center account were connected, but the store still needed additional requirements before Google could fully evaluate it.
+
+![Google & YouTube setup checklist showing online store requirements.](gmc-02-store-requirements.png){#fig-checklist width="100%"}
+
+The setup process required a public online store, refund policy, terms of service, and contact information. I added policy information and continued the setup. Later, the Google & YouTube overview showed that Google Merchant Center was connected, but there was still a warning for missing business address information.
+
+![Connected services page showing Google Merchant Center warning and Google Analytics active.](gmc-03-connected-services.png){#fig-connected width="100%"}
+
+# Product Sync or Product Listing Evidence
+
+The Shopify store successfully connected to Google Merchant Center, and the Merchant Center account received product data from Shopify. The Merchant Center overview showed **8 total products** in the account.
+
+The product listing page showed that product information was imported through the **Shopify App API**. Product titles, prices, availability, and data source information appeared in Google Merchant Center. However, the products were not fully approved. Some were marked as **Limited**, and some were marked as **Not approved**.
+
+![Google Merchant Center product list showing synced products from Shopify.](gmc-05-products-list.png){#fig-products width="100%"}
+
+## Product Sync Summary
+
+| Product sync question | Result |
+|------------------------------------|------------------------------------|
+| Was I able to reach a product listing screen? | Yes. Google Merchant Center showed the synced product list. |
+| Did Shopify products sync? | Yes. 8 products synced from Shopify. |
+| What data source was used? | Shopify App API. |
+| Were all products approved? | No. Some products were Limited and some were Not approved. |
+| Main issue found | Missing shipping information and pending initial review. |
+
+# Setup Barriers and Warnings
+
+When I opened a product marked as needing attention, Google Merchant Center showed the specific issue: **Missing shipping information**. This limited product visibility in the United States because customers need to know shipping cost and delivery time before products can appear properly in Google Shopping listings.
+
+![Product details page showing missing shipping information and pending initial review.](gmc-06-product-issues.png){#fig-issues width="100%"}
+
+The **Shipping and returns** page confirmed the problem. Google Merchant Center showed that no shipping policy had been added for the United States, and the shipping policy table had no results.
+
+![Shipping and returns page showing no shipping policies configured.](gmc-07-shipping-returns.png){#fig-shipping width="100%"}
+
+::: callout-warning
+## Main Barriers Found
+
+The main setup barriers were missing shipping information, missing or incomplete business information during setup, and products pending Google's initial review. These barriers prevented the products from being fully approved or fully visible in Google Shopping.
+:::
+
+# Fixes Needed Before a Real Launch
+
+A real retailer would need to fix several issues before launching Google Shopping listings or Google Shopping Ads.
+
+| Issue | Why it matters | Fix needed |
+|------------------------|------------------------|------------------------|
+| Missing shipping information | Google needs shipping cost and delivery time before products can be shown to customers. | Add a shipping policy in Merchant Center for the United States. |
+| Missing ship-from location | Google needs to understand where orders are shipped from. | Add a ship-from location with the store address. |
+| Pending initial review | New Merchant Center accounts and products must be reviewed before approval. | Wait for review and resolve any product issues. |
+| Business information warning | Google needs complete store information to evaluate trust and legitimacy. | Add complete business details in Merchant Center. |
+| Policy readiness | Customers need access to refund, shipping, privacy, and terms information. | Add policy pages and link them in the store footer. |
+| Product data completeness | Product listings perform better when titles, descriptions, categories, prices, images, and availability are clear. | Improve product attributes and confirm product categories. |
+
+# CPP Farm Store Reflection
+
+Based on my experience connecting Shopify to Google Merchant Center, CPP Farm Store would need to prepare both its store information and product catalog carefully before launching Google Shopping Ads. The technical connection between Shopify and Google Merchant Center was possible, and my practice store successfully synced 8 products through the Shopify App API. However, the products were not immediately approved because Google still required shipping information and product review.
+
+For CPP Farm Store, this means product data quality would be very important. Each product should have a clear title, detailed description, accurate price, product image, inventory status, and appropriate category. Products such as fresh produce, pickled items, honey, preserves, and beverages should be organized carefully because Google uses product data to understand what is being sold and where it should appear. High-quality product photography would also help the store look more trustworthy and professional.
+
+CPP Farm Store should also prepare complete business and customer service information before connecting to Merchant Center. This includes a public website, contact information, business address, shipping policy, return policy, privacy policy, and terms of service. My setup showed that missing shipping information can limit product visibility, so CPP Farm Store would need to clearly define shipping methods, delivery times, costs, and pickup options before running ads.
+
+Overall, Google Merchant Center is not only a product feed tool. It also evaluates whether the online store is credible and ready for customers. Before launching Google Shopping Ads, CPP Farm Store should make sure the Shopify store is complete, customer-friendly, and policy-compliant. This would improve approval chances and create a better shopping experience for students, faculty, alumni, local customers, and gift buyers.[^1]
+
+[^1]: This report is based on a course practice store and does not represent a final live advertising launch.
+
+# Appendix
+
+## GitHub Pages and Repository
+
+Please replace the links below with the final published links after uploading the project folder to GitHub.
+
+-   **GitHub Page:** [Add GitHub Pages URL here](https://example.com)
+-   **GitHub Repo:** [Add GitHub Repository URL here](https://github.com/)
+
+## Screenshots Used
+
+The screenshots used in this report document the Google & YouTube sales channel setup, Google Merchant Center connection status, product synchronization results, product issue details, and missing shipping configuration.
